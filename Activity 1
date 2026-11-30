@@ -1,0 +1,7 @@
+input("A set wiith n elements has 2^n subjects. Press Enter")
+print(" 3 elements 2^3= ", 2**3, "subjects")
+print(" mask 5= binary", bin(5)[2:], "selects poositions 0 and 2")
+n=int(input("Enter number  of elements (try 4 or 5): "))
+guess=input("How many subjects does a set of " + str(n) + "elements have?")
+input("Each element is in or out - 2 choices per ellement. Press Enter")
+print(" ", n, "elements subjects: ", 2**n, "your guess:", guess)
